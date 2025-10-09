@@ -1,0 +1,83 @@
+ body {
+      background-color: #323232;
+      font-family: 'Open Sans', sans-serif;
+      color: white;
+      margin: 0;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    /* Tabelle */
+    #content {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 80vh; /* Vertikal zentrieren */
+      position: relative;
+    }
+
+    table {
+      border-collapse: collapse;
+      border: none; /* Keine äußere Rahmenlinie */
+    }
+
+    td {
+      width: 100px;
+      height: 100px;
+      text-align: center;
+      vertical-align: middle;
+      font-size: 2.5rem;
+      cursor: pointer;
+      border: 5px solid white;
+    }
+
+    td:hover {
+      background-color: #444; /* Hover-Effekt */
+    }
+
+    /* Nur innere Linien anzeigen (nicht außen) */
+    tr:first-child td {
+      border-top: none;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    tr td:first-child {
+      border-left: none;
+    }
+    tr td:last-child {
+      border-right: none;
+    }
+
+    /* Farben für Symbole */
+    .circle {
+      color: #00bfff; /* Hellblau */
+    }
+    .cross {
+      color: #ff4444; /* Hellrot */
+    }
+
+    .center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    display: block;
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: 2px solid #fff;
+    color: #fff;
+    background-color: #00B0EF;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #96cadd;
+}
